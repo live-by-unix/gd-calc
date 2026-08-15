@@ -281,7 +281,7 @@ Potential features for future versions:
 
 ## License
 
-This project is open source and available for educational purposes.
+This project is open source and available for educational purposes under the MIT [LICENSE].
 
 ## Credits
 
