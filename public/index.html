@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GD Calculator - Geometry Dash Difficulty Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="faces/insane.png">
+</head>
+<body>
+    <div class="calculator-container">
+        <header class="calculator-header">
+            <h1>GD Calculator</h1>
+            <p class="subtitle">Geometry Dash Difficulty Calculator</p>
+        </header>
+
+        <div class="calculator-body">
+            <!-- Difficulty Face Buttons Section -->
+            <section class="difficulty-section">
+                <h2>Difficulty Faces</h2>
+                <div class="difficulty-buttons" id="difficultyButtons">
+                    <!-- Buttons will be dynamically generated -->
+                </div>
+            </section>
+
+            <div class="main-content">
+                <!-- Calculator Operations Sidebar -->
+                <aside class="operations-sidebar">
+                    <h2>Operations</h2>
+                    <div class="operation-buttons">
+                        <button class="op-btn add" data-op="+">+</button>
+                        <button class="op-btn subtract" data-op="-">−</button>
+                        <button class="op-btn multiply" data-op="*">×</button>
+                        <button class="op-btn divide" data-op="/">÷</button>
+                        <button class="op-btn parenthesis" data-op="(">(</button>
+                        <button class="op-btn parenthesis" data-op=")">)</button>
+                        <button class="op-btn equals" data-op="=">=</button>
+                        <button class="op-btn clear" data-op="C">C</button>
+                    </div>
+                </aside>
+
+                <!-- Main Display Section -->
+                <main class="display-section">
+                    <div class="expression-display">
+                        <h3>Expression</h3>
+                        <div class="expression-content" id="expressionDisplay">
+                            <span class="placeholder">Select difficulties and operations</span>
+                        </div>
+                    </div>
+
+                    <div class="result-display">
+                        <h3>Result</h3>
+                        <div class="result-content" id="resultDisplay">
+                            <div class="result-placeholder">-</div>
+                        </div>
+                        <div class="result-name" id="resultName"></div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

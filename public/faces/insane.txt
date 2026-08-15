@@ -1,0 +1,3 @@
+face: INSANE
+asset: insane.png
+value: 5

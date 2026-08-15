@@ -1,0 +1,3 @@
+face: INSANE-DEMON
+asset: insane-demon.png
+value: 9

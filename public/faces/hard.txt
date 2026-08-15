@@ -1,0 +1,3 @@
+face: HARD
+asset: hard.png
+value: 3

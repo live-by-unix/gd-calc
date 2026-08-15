@@ -1,0 +1,3 @@
+face: NORMAL
+asset: normal.png
+value: 2

@@ -1,0 +1,3 @@
+face: EASY-DEMON
+asset: easy-demon.png
+value: 6

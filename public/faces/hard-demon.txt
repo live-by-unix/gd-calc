@@ -1,0 +1,3 @@
+face: HARD-DEMON
+asset: hard-demon.png
+value: 8

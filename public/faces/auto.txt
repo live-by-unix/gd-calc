@@ -1,0 +1,3 @@
+face: AUTO
+asset: auto.png
+value: 0

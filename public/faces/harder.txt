@@ -1,0 +1,3 @@
+face: HARDER
+asset: harder.png
+value: 4

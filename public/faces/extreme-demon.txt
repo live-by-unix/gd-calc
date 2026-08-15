@@ -1,0 +1,3 @@
+face: EXTREME-DEMON
+asset: extreme-demon.png
+value: 10

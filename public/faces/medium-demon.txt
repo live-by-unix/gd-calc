@@ -1,0 +1,3 @@
+face: MEDIUM-DEMON
+asset: medium-demon.png
+value: 7
